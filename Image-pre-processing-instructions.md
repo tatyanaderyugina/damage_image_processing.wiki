@@ -5,8 +5,11 @@ This document provides instructions for pre-processing images needed for hurrica
 For questions, please contact Katie Kolodner (katielk@princeton.edu) or Rachel Young (rmyoung@princeton.edu).
 
 **Preprocessing Steps:**
+
 **1. Obtain pre and post imagery from Maxar Open Data Program site.** 
+
 **Source:** https://www.maxar.com/open-data/
+
 * Scroll down to see list of years with events, click on the years to see a list of specific events and click on “Learn more” to go to the data corresponding to a specific event.
 * We are currently focusing on US events only. 
 * Example imagery source: https://www.maxar.com/open-data/hurricane-delta
