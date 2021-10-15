@@ -45,14 +45,15 @@ Pre imagery after clipping - hurricane-name-number_pre_disaster.tif
 Post imagery after clipping - hurricane-name-number_post_disaster.tif
 where “name” is the name of the hurricane and “number” is a number count of the images. “number” should be “01” unless there are multiple pre or post images (in which case use 01, 02, 03, etc.).
 
-4. Split pre and post TIF images into identical 1024 x 1024 tiles. 
+**4. Split pre and post TIF images into identical 1024 x 1024 tiles.**
 
 Run the following command in the computer system's terminal to install the GDAL package:
-`conda install -c conda-forge gdal'
+    
+    conda install -c conda-forge gdal
 
 Run the following command in the computer system's terminal after setting the correct directory:
 
-`gdal_retile.py -ps 1024 1024 -targetDir directoryname filename.tif'
+    gdal_retile.py -ps 1024 1024 -targetDir directoryname filename.tif
 
 Visually inspect the tiles produced and delete non-1024 x 1024 tiles. These are usually in the last columns and row of the tiling.
 
