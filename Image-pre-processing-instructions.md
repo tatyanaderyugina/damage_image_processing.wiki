@@ -22,6 +22,10 @@ If there is overlap between the post images, select the image(s) with the greate
 
 **Pre-disaster images:** select the image of the closest date that is RGB and has mostly no clouds over areas with buildings; also upload into ArcGIS Pro or QGIS. Note that if the pre and post images appear to be of different geographic regions on ArcGIS Pro/QGIS, the next closest date (and so on) for the pre image should then be downloaded and used instead. If possible, only select pre images taken in the last year. Perfect overlap between the pre and post images is also unlikely – only a subset overlap is needed.
 
+_Notes on multiple images in pre or post period_: There may be instances where it is beneficial to select multiple pre images to maximize coverage with the post images (or vice versa). It is best to air on the over-selection side and download multiple pre or post images as long as they are non-overlapping (e.g. the multiple pre images do not overlap with each other).  
+
+_Note on cloud coverage_: If there are no pre or post images free of cloud coverage over buildings then users should select the image(s) with the least cloud coverage over buildings. Note that cloud coverage will prevent the algorithm from detecting buildings so the result will be similar to missing data. 
+
 **Organization:** place the downloaded into subfolders named “pre” and “post” (for pre- and post-event images, respectively) and then place subfolders into folder named with the hurricane name (e.g., “delta”).
 
 **Proper file names:** save the raw pre and post images with the same file name as provided from Maxar.
@@ -36,6 +40,9 @@ Use visual inspection of the obtained pre and post images to determine the maxim
 6.	Then select "Create" and select "rectangle."
 7.	Create a rectangle with completely horizontal and vertical edges, ensuring that the rectangle encompasses both the pre and post imagery.
 8.	Once the rectangle is created, use the "Clip Raster" tool under "Tools" to clip the pre and post imagery, separately, to size of the rectangle.    
+
+_Notes on multiple images in pre or post period_: Clipping creates a new clipped layer in ArcGIS based on the original image. Therefore, if you have selected multiple pre images or multiple post images you can use this same clipping procedure. However, at the end of this process you will see multiple new layers (one corresponding to each image selected). If multiple pre or post images are selected and they each partially cover the corresponding post or pre image the user should split to corresponding post or pre image to match the multiple pre or post images. (e.g. If two post images overlap one pre image then the user should split the pre image into two during the clipping procedure. In the end there will be 4 images, 2 pre and 2 post, total).
+
 
 **3. Export clipped pre and post imagery to a single folder**
 To export the imagery right click the clipped file in ArcGIS (or QGIS) and select "Data" and "Export Raster." 
