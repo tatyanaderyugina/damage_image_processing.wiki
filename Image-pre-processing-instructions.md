@@ -96,12 +96,12 @@ Final post imagery - hurricane-name-number_num_num_post_disaster.png
 -------------
 Provide both original TIF numbered clips and PNG numbered clips in separate folders.
 
-Provide also a disaster damage profile:
+In addition to the TIF and PNG images, please provide the below information about the disaster (i.e. a disaster damage profile). This information will help us identify which prediction weights to use when running the prediction algorithm.
 
 1) Type of damage (flood/rain/storm surge, wind, or both)
 
 2) Terrain of disaster location based off imagery (rural/grasslands/farmland, urban, suburban, beach)
 
-3) State of disaster location
+3) State of disaster (e.g. AL, TX, NC, etc.)
 
---> Upload as companion "hurricane-name.txt" or "hurricane-name.doc" file
+--> Upload this information as a companion "hurricane-name.txt" or "hurricane-name.doc" file
