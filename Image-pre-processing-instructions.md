@@ -1,11 +1,11 @@
 **Description:**
-
+-------------
 This document provides instructions for pre-processing images needed for hurricane damage training and prediction algorithms. The process involves working in ArcGIS to (1) identify overlapping raw pre- and post-disaster satellite images, (2) clip the images into the correct dimensions, and (3) correctly (re)name the clipped images. Preprocessing also involves performing color correction in R using provided code. Please follow these instructions carefully and conform to the naming convention outlined below.
 
 For questions, please contact Katie Kolodner (katielk@princeton.edu) or Rachel Young (rmyoung@princeton.edu).
 
 **Preprocessing Steps:**
-
+-------------
 **1. Obtain pre and post imagery from Maxar Open Data Program site.** 
 
 **Source:** https://www.maxar.com/open-data/
